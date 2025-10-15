@@ -1,0 +1,12 @@
+{
+    "HSG": [
+        {
+            "task": "Car Prowling",
+            "done": false
+        },
+        {
+            "task": "Receiptless Returns",
+            "done": false
+        }
+    ]
+}
